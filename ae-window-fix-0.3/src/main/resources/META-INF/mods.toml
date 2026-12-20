@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+
+[[mods]]
+modId="aewindowfix"
+version="0.3.0"
+displayName="AE Window Fix"
+displayTest="IGNORE_ALL_VERSION"
+authors="AE Window Fix contributors"
+description='''
+Bounded lookahead for the JIT graph scheduler in GregTech Leisure 1.4.5.5.
+Runs on the machine hosting the world. No custom packets or saved data.
+'''
+
+[[dependencies.aewindowfix]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.16,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.aewindowfix]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.aewindowfix]]
+modId="gtlcore"
+mandatory=true
+versionRange="[1.2.3.4]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.aewindowfix]]
+modId="ae2"
+mandatory=true
+versionRange="[15.4.10]"
+ordering="AFTER"
+side="BOTH"

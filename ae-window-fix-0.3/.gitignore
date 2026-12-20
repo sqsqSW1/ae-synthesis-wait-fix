@@ -1,0 +1,7 @@
+# Local generated material
+build/
+*.class
+*.log
+*.zip
+friend-local/
+nbt-python/

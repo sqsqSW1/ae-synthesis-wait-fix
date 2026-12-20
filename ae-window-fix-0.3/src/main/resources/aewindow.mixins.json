@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.aewindow.mixin",
+  "plugin": "dev.aewindow.Compatibility",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "WindowAccess",
+    "OrderedAccess",
+    "GroupAccess",
+    "SchedulerMixin",
+    "TimingMixin",
+    "RuntimeMixin",
+    "ReasonMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
