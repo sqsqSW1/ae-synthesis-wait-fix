@@ -1,0 +1,8 @@
+{
+ "required": false,
+ "minVersion": "0.8.5",
+ "package": "local.aediag.mixin",
+ "compatibilityLevel": "JAVA_17",
+ "mixins": ["RuntimeProbe","SchedulerProbe","ProviderProbe"],
+ "injectors": {"defaultRequire": 0}
+}

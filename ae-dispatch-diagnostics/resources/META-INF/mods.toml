@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+
+[[mods]]
+modId="aedispatchdiag"
+version="0.1.0"
+displayName="AE Dispatch Diagnostics"
+authors="GTL local diagnostics"
+displayTest="IGNORE_ALL_VERSION"
+description='''GTL 1.4.5.5 超限演算阵列 GRAPH / JIT 调度只读诊断。自动写入 logs/ae-dispatch/。'''
+
+[[dependencies.aedispatchdiag]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.aedispatchdiag]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.aedispatchdiag]]
+modId="gtlcore"
+mandatory=true
+versionRange="[1.2.3.4]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.aedispatchdiag]]
+modId="ae2"
+mandatory=true
+versionRange="[15.4.10]"
+ordering="AFTER"
+side="BOTH"

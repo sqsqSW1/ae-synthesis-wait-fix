@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+
+[[mods]]
+modId="aewindowfix"
+version="0.1.0"
+displayName="AE Window Fix (Experimental)"
+authors="GTL local diagnostics"
+displayTest="IGNORE_ALL_VERSION"
+description="Experimental JIT independent dispatch for GTL 1.4.5.5."
+[[dependencies.aewindowfix]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.aewindowfix]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.aewindowfix]]
+modId="gtlcore"
+mandatory=true
+versionRange="[1.2.3.4]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.aewindowfix]]
+modId="ae2"
+mandatory=true
+versionRange="[15.4.10]"
+ordering="AFTER"
+side="BOTH"
