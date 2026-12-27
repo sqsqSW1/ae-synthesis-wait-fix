@@ -1,0 +1,166 @@
+SHA256 82776ef010745328f094823a8330cc2087ab412cb4703a02f73f92ddbe5756d9  AE-Window-Fix-0.6.0-experimental-GTL1.4.5.5.jar
+Trial 1
+BENCH v05 burst first_ns=351400 peak_ns=409000 ten_sec_ns=3670000 early=480 half_tick=84 end=408 bytes=3473400
+BENCH v05 active=false median_ns=12636 p90_ns=20390 median_bytes=7751 first_ns=476700 peak_ns=476700 ten_sec_ns=943300
+BENCH v05 active=true median_ns=44912 p90_ns=53739 median_bytes=13964 first_ns=600600 peak_ns=621200 ten_sec_ns=2528300
+BENCH v06 burst first_ns=200800 peak_ns=328700 ten_sec_ns=3583000 early=480 half_tick=48 end=408 bytes=3389096
+BENCH v06 active=false median_ns=5576 p90_ns=12464 median_bytes=1736 first_ns=206300 peak_ns=210000 ten_sec_ns=393100
+BENCH v06 active=true median_ns=14271 p90_ns=19336 median_bytes=8822 first_ns=146700 peak_ns=146800 ten_sec_ns=768400
+Trial 2
+BENCH v05 burst first_ns=380300 peak_ns=427500 ten_sec_ns=3680300 early=480 half_tick=84 end=408 bytes=3473400
+BENCH v05 active=false median_ns=12337 p90_ns=17313 median_bytes=7751 first_ns=452500 peak_ns=452500 ten_sec_ns=909600
+BENCH v05 active=true median_ns=16829 p90_ns=21288 median_bytes=13964 first_ns=298000 peak_ns=301800 ten_sec_ns=1037200
+BENCH v06 burst first_ns=191500 peak_ns=301600 ten_sec_ns=3572200 early=480 half_tick=48 end=408 bytes=3389096
+BENCH v06 active=false median_ns=5419 p90_ns=11478 median_bytes=1736 first_ns=197800 peak_ns=197800 ten_sec_ns=363400
+BENCH v06 active=true median_ns=17662 p90_ns=27440 median_bytes=8822 first_ns=188200 peak_ns=211300 ten_sec_ns=936000
+Trial 3
+BENCH v05 burst first_ns=355400 peak_ns=396400 ten_sec_ns=3464600 early=480 half_tick=84 end=408 bytes=3473400
+BENCH v05 active=false median_ns=12579 p90_ns=15971 median_bytes=7751 first_ns=441300 peak_ns=441300 ten_sec_ns=908800
+BENCH v05 active=true median_ns=38688 p90_ns=53107 median_bytes=13964 first_ns=604500 peak_ns=614700 ten_sec_ns=2238400
+BENCH v06 burst first_ns=193900 peak_ns=351500 ten_sec_ns=3574100 early=480 half_tick=48 end=408 bytes=3465896
+BENCH v06 active=false median_ns=5557 p90_ns=12932 median_bytes=1736 first_ns=203600 peak_ns=203600 ten_sec_ns=373400
+BENCH v06 active=true median_ns=14352 p90_ns=22183 median_bytes=8819 first_ns=134000 peak_ns=134000 ten_sec_ns=739900
+Trial 3: verification results (repetitive scan diagnostics omitted)
+org.cgse.core.JitGraphScheduler callbacks=[tryOpen] targets=[accepted, poll, resourceChanged]
+twoSlow {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+RANK v6=false fanout=false firstCritical=36 firstOther=4 end=340 delivered=1
+RANK v6=false fanout=true firstCritical=36 firstOther=4 end=168 delivered=1
+stream updated=true cfg=false conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+stream updated=true cfg=false conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=true drip=true held=128 early=64 end=412 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=true drip=true held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=320 early=160 end=408 COMPLETED
+priority updated=true {slow=0, long=4, short=8, next=16, wait=400, final=404}
+waves updated=true reload=false early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+waves updated=true reload=true early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+deep v05 depth=180 missing=false drip=false budget=2048 parallel=128 final=1120 end=1124 COMPLETED
+deep v05 depth=160 missing=false drip=false budget=2048 parallel=0 final=1040 end=1044 COMPLETED
+deep v05 depth=64 missing=false drip=false budget=2048 parallel=0 final=656 end=660 COMPLETED
+deep v05 depth=2 missing=false drip=false budget=4096 parallel=0 final=408 end=412 COMPLETED
+deep v05 depth=2 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v05 depth=2 missing=false drip=true budget=1 parallel=12 final=580 end=584 COMPLETED
+deep v05 depth=5 missing=false drip=false budget=4096 parallel=0 final=420 end=424 COMPLETED
+deep v05 depth=5 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v05 depth=5 missing=false drip=true budget=1 parallel=12 final=592 end=596 COMPLETED
+deep v05 depth=24 missing=false drip=false budget=4096 parallel=0 final=496 end=500 COMPLETED
+deep v05 depth=24 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v05 depth=24 missing=false drip=true budget=1 parallel=12 final=668 end=672 COMPLETED
+fanout v05 reload=false early=80/80 end=440 COMPLETED
+fanout v05 reload=true early=80/80 end=440 COMPLETED
+region v05 config=false reload=false {slow=0, parallel=8, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+region v05 config=false reload=true {slow=0, parallel=0, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+region v05 config=true reload=false {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+region v05 config=true reload=true {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+org.cgse.core.JitGraphScheduler callbacks=[tryOpen] targets=[accepted, finished, poll, resourceChanged]
+org.cgse.core.JitPoolTiming callbacks=[] targets=[confirmed, drained, tick]
+twoSlow {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+HISTORY powder=296
+RANK v6=true fanout=false firstCritical=4 firstOther=8 end=308 delivered=1
+RANK v6=true fanout=true firstCritical=4 firstOther=8 end=168 delivered=1
+stream updated=true cfg=false conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+stream updated=true cfg=false conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=true drip=true held=128 early=64 end=412 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=true drip=true held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=320 early=160 end=408 COMPLETED
+priority updated=true {slow=0, long=4, short=8, next=16, wait=400, final=404}
+waves updated=true reload=false early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+waves updated=true reload=true early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+region v06 config=false reload=false {slow=0, parallel=8, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+region v06 config=false reload=true {slow=0, parallel=0, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+region v06 config=true reload=false {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+region v06 config=true reload=true {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+deep v06 depth=180 missing=false drip=false budget=2048 parallel=92 final=1120 end=1124 COMPLETED
+deep v06 depth=160 missing=false drip=false budget=2048 parallel=4 final=1040 end=1044 COMPLETED
+deep v06 depth=64 missing=false drip=false budget=2048 parallel=4 final=656 end=660 COMPLETED
+deep v06 depth=2 missing=false drip=false budget=4096 parallel=0 final=408 end=412 COMPLETED
+deep v06 depth=2 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v06 depth=2 missing=false drip=true budget=1 parallel=12 final=580 end=584 COMPLETED
+deep v06 depth=5 missing=false drip=false budget=4096 parallel=0 final=420 end=424 COMPLETED
+deep v06 depth=5 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v06 depth=5 missing=false drip=true budget=1 parallel=12 final=592 end=596 COMPLETED
+deep v06 depth=24 missing=false drip=false budget=4096 parallel=0 final=496 end=500 COMPLETED
+deep v06 depth=24 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v06 depth=24 missing=false drip=true budget=1 parallel=12 final=668 end=672 COMPLETED
+fanout v06 reload=false early=80/80 end=440 COMPLETED
+fanout v06 reload=true early=80/80 end=440 COMPLETED
+twoSlow {slow=0, waiting=400, parallel=400, final=700} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+normal {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+reverse {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shared {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shortfall {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+partial {slow=0, waiting=400, parallel=400, final=408} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+retry {slow=0, waiting=400, parallel=408, final=412} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+J2 solder=2300880 permit=true
+J2 solder=145872 permit=true
+J2 solder=145871 permit=false
+BOUNDARY overflow reset physical reverse missing mixed PASS
+twoSlow {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+normal {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+reverse {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shared {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shortfall {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+partial {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+retry {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+With diagnostics
+org.cgse.core.JitGraphScheduler callbacks=[tryOpen] targets=[accepted, finished, poll, resourceChanged]
+org.cgse.core.JitPoolTiming callbacks=[] targets=[confirmed, drained, tick]
+J2 solder=2300880 permit=true
+J2 solder=145872 permit=true
+J2 solder=145871 permit=false
+BOUNDARY overflow reset physical reverse missing mixed PASS
+twoSlow {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+normal {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+reverse {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shared {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shortfall {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+partial {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+retry {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+twoSlow {slow=0, parallel=4, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+HISTORY powder=296
+RANK v6=true fanout=false firstCritical=4 firstOther=8 end=308 delivered=1
+RANK v6=true fanout=true firstCritical=4 firstOther=8 end=168 delivered=1
+deep v06 depth=180 missing=false drip=false budget=2048 parallel=92 final=1120 end=1124 COMPLETED
+deep v06 depth=160 missing=false drip=false budget=2048 parallel=4 final=1040 end=1044 COMPLETED
+deep v06 depth=64 missing=false drip=false budget=2048 parallel=4 final=656 end=660 COMPLETED
+deep v06 depth=2 missing=false drip=false budget=4096 parallel=0 final=408 end=412 COMPLETED
+deep v06 depth=2 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v06 depth=2 missing=false drip=true budget=1 parallel=12 final=580 end=584 COMPLETED
+deep v06 depth=5 missing=false drip=false budget=4096 parallel=0 final=420 end=424 COMPLETED
+deep v06 depth=5 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v06 depth=5 missing=false drip=true budget=1 parallel=12 final=592 end=596 COMPLETED
+deep v06 depth=24 missing=false drip=false budget=4096 parallel=0 final=496 end=500 COMPLETED
+deep v06 depth=24 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v06 depth=24 missing=false drip=true budget=1 parallel=12 final=668 end=672 COMPLETED
+fanout v06 reload=false early=80/80 end=440 COMPLETED
+fanout v06 reload=true early=80/80 end=440 COMPLETED
+stream updated=true cfg=false conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+stream updated=true cfg=false conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=true cfg=false conflict=false reload=true drip=true held=128 early=64 end=412 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=true drip=true held=128 early=64 end=408 COMPLETED
+stream updated=true cfg=true conflict=false reload=false drip=false held=320 early=160 end=408 COMPLETED
+priority updated=true {slow=0, long=4, short=8, next=16, wait=400, final=404}
+waves updated=true reload=false early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+waves updated=true reload=true early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+region v06 config=false reload=false {slow=0, parallel=8, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+region v06 config=false reload=true {slow=0, parallel=0, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+region v06 config=true reload=false {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+region v06 config=true reload=true {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+PASS

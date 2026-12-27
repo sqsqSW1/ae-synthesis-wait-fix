@@ -1,0 +1,345 @@
+SHA256 33a9821699760db635a678551990880fa7f4cc8170218d46b888b7b8c147daf2  AE-Window-Fix-0.5.0-experimental-GTL1.4.5.5.jar
+Trial 1
+BENCH v04 active=false median_ns=55185 p90_ns=70013 median_bytes=47517
+BENCH v04 active=true median_ns=67155 p90_ns=136469 median_bytes=56417
+BENCH v05 active=false median_ns=28996 p90_ns=35679 median_bytes=7748
+BENCH v05 active=true median_ns=57801 p90_ns=83441 median_bytes=13956
+Trial 2
+BENCH v04 active=false median_ns=70391 p90_ns=91925 median_bytes=47517
+BENCH v04 active=true median_ns=227628 p90_ns=363669 median_bytes=56384
+BENCH v05 active=false median_ns=19844 p90_ns=34002 median_bytes=7748
+BENCH v05 active=true median_ns=86054 p90_ns=104253 median_bytes=13956
+Trial 3
+BENCH v04 active=false median_ns=76989 p90_ns=100189 median_bytes=47520
+BENCH v04 active=true median_ns=102099 p90_ns=192987 median_bytes=56424
+BENCH v05 active=false median_ns=22610 p90_ns=35394 median_bytes=7748
+BENCH v05 active=true median_ns=68999 p90_ns=90675 median_bytes=13956
+Final verification
+org.cgse.core.JitGraphScheduler callbacks=[tryOpen] targets=[accepted, poll]
+stream updated=false cfg=false conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=false cfg=false conflict=false reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=false cfg=false conflict=false reload=false drip=false held=129 early=0 end=408 COMPLETED
+stream updated=false cfg=false conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=false cfg=false conflict=false reload=true drip=true held=128 early=0 end=440 COMPLETED
+stream updated=false cfg=true conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+stream updated=false cfg=true conflict=false reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=false cfg=true conflict=false reload=false drip=false held=129 early=0 end=408 COMPLETED
+stream updated=false cfg=true conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+stream updated=false cfg=true conflict=false reload=true drip=true held=128 early=0 end=420 COMPLETED
+stream updated=false cfg=true conflict=false reload=false drip=false held=320 early=0 end=408 COMPLETED
+priority updated=false {slow=0, short=4, long=8, next=16, wait=400, final=404}
+waves updated=false reload=false early=0 {slow=0, wait=400, produce=404, parallel=404, final=412} COMPLETED
+waves updated=false reload=true early=0 {slow=0, wait=400, produce=404, parallel=404, final=412} COMPLETED
+deep v04 depth=160 missing=false drip=false budget=2048 parallel=8 final=1040 end=1044 COMPLETED
+deep v04 depth=64 missing=false drip=false budget=2048 parallel=0 final=656 end=660 COMPLETED
+deep v04 depth=2 missing=false drip=false budget=4096 parallel=0 final=408 end=412 COMPLETED
+deep v04 depth=2 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+deep v04 depth=2 missing=false drip=true budget=1 parallel=12 final=580 end=584 COMPLETED
+deep v04 depth=5 missing=false drip=false budget=4096 parallel=0 final=420 end=424 COMPLETED
+deep v04 depth=5 missing=true drip=false budget=1024 parallel=408 final=708 end=712 COMPLETED
+deep v04 depth=5 missing=false drip=true budget=1 parallel=12 final=592 end=596 COMPLETED
+deep v04 depth=24 missing=false drip=false budget=4096 parallel=0 final=496 end=500 COMPLETED
+deep v04 depth=24 missing=true drip=false budget=1024 parallel=408 final=708 end=712 COMPLETED
+deep v04 depth=24 missing=false drip=true budget=1 parallel=12 final=668 end=672 COMPLETED
+fanout v04 reload=false early=80/80 end=440 COMPLETED
+fanout v04 reload=true early=80/80 end=440 COMPLETED
+region v04 config=false reload=false {slow=0, parallel=8, wait=400, a=404, shared=404, b=408, final=412} end=416 COMPLETED
+region v04 config=false reload=true {slow=0, parallel=0, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+region v04 config=true reload=false {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+region v04 config=true reload=true {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+org.cgse.core.JitGraphScheduler callbacks=[tryOpen] targets=[accepted, poll, resourceChanged]
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=213 skipped=639 promoted=[]
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+stream updated=true cfg=false conflict=false reload=false drip=false held=1 early=0 end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=false conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=false conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+stream updated=true cfg=false conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+stream updated=true cfg=false conflict=false reload=true drip=true held=128 early=64 end=416 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+stream updated=true cfg=true conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+stream updated=true cfg=true conflict=false reload=true drip=true held=128 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=320 early=160 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=2
+[AEWindowFix] v0.5.0 tick=16 head=1 partial=0 sharedConfig=0 deep=false protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=204 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+priority updated=true {slow=0, long=4, short=8, next=16, wait=400, final=404}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=3 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=80 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=3 skipped=2 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+waves updated=true reload=false early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=3 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=80 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=3 skipped=2 promoted=1
+waves updated=true reload=true early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=[]
+region v05 config=false reload=false {slow=0, parallel=8, wait=400, a=400, shared=404, b=404, final=408} end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=[]
+region v05 config=false reload=true {slow=0, parallel=0, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=2 promoted=[]
+region v05 config=true reload=false {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=2 promoted=[]
+region v05 config=true reload=true {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=159 skipped=160 promoted=1
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=159 skipped=160 promoted=[]
+[AEWindowFix] v0.5.0 tick=408 head=4 partial=0 sharedConfig=0 deep=true protected=0 windows=156 skipped=157 promoted=[]
+[AEWindowFix] v0.5.0 tick=608 head=54 partial=0 sharedConfig=0 deep=true protected=0 windows=106 skipped=107 promoted=[]
+[AEWindowFix] v0.5.0 tick=808 head=104 partial=0 sharedConfig=0 deep=true protected=0 windows=56 skipped=57 promoted=[]
+[AEWindowFix] v0.5.0 tick=1008 head=154 partial=0 sharedConfig=0 deep=true protected=0 windows=6 skipped=7 promoted=[]
+deep v05 depth=160 missing=false drip=false budget=2048 parallel=8 final=1040 end=1044 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=63 skipped=64 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=63 skipped=64 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=62 skipped=63 promoted=[]
+[AEWindowFix] v0.5.0 tick=600 head=52 partial=0 sharedConfig=0 deep=true protected=0 windows=12 skipped=13 promoted=[]
+deep v05 depth=64 missing=false drip=false budget=2048 parallel=0 final=656 end=660 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+deep v05 depth=2 missing=false drip=false budget=4096 parallel=0 final=408 end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=3 promoted=[]
+deep v05 depth=2 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=1
+deep v05 depth=2 missing=false drip=true budget=1 parallel=12 final=580 end=584 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=5 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=5 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=4 skipped=4 promoted=[]
+deep v05 depth=5 missing=false drip=false budget=4096 parallel=0 final=420 end=424 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=6 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=6 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=4 skipped=4 promoted=1
+deep v05 depth=5 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=5 promoted=1
+deep v05 depth=5 missing=false drip=true budget=1 parallel=12 final=592 end=596 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=24 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=24 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=22 skipped=23 promoted=[]
+deep v05 depth=24 missing=false drip=false budget=4096 parallel=0 final=496 end=500 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=25 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=25 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=22 skipped=23 promoted=1
+deep v05 depth=24 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=24 promoted=1
+deep v05 depth=24 missing=false drip=true budget=1 parallel=12 final=668 end=672 COMPLETED
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=4 promoted=32
+[AEWindowFix] v0.5.0 tick=72 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=7 skipped=7 promoted=32
+[AEWindowFix] v0.5.0 tick=136 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=9 skipped=9 promoted=16
+fanout v05 reload=false early=80/80 end=440 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=4 promoted=32
+[AEWindowFix] v0.5.0 tick=40 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=7 skipped=6 promoted=32
+[AEWindowFix] v0.5.0 tick=104 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=9 skipped=9 promoted=29
+[AEWindowFix] v0.5.0 tick=408 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=6 skipped=6 promoted=[]
+fanout v05 reload=true early=80/80 end=440 COMPLETED
+twoSlow {slow=0, waiting=400, parallel=404, final=704} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+normal {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+reverse {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shared {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+shortfall {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+partial {slow=0, waiting=400, parallel=400, final=408} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+retry {slow=0, waiting=400, parallel=408, final=412} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+J2 solder=2300880 permit=true
+J2 solder=145872 permit=true
+J2 solder=145871 permit=false
+BOUNDARY overflow reset physical reverse missing mixed PASS
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+twoSlow {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+normal {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+reverse {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+shared {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+shortfall {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+partial {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+retry {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+With diagnostics
+org.cgse.core.JitGraphScheduler callbacks=[tryOpen] targets=[accepted, poll, resourceChanged]
+J2 solder=2300880 permit=true
+J2 solder=145872 permit=true
+J2 solder=145871 permit=false
+BOUNDARY overflow reset physical reverse missing mixed PASS
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+twoSlow {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+normal {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+reverse {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+shared {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+shortfall {slow=0, waiting=400, parallel=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+partial {slow=0, parallel=0, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+retry {slow=0, parallel=8, waiting=400, final=404} delivered=1 COMPLETED {waiting=1, slow=1, parallel=42, final=1}
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=159 skipped=160 promoted=1
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=159 skipped=160 promoted=[]
+[AEWindowFix] v0.5.0 tick=408 head=4 partial=0 sharedConfig=0 deep=true protected=0 windows=156 skipped=157 promoted=[]
+[AEWindowFix] v0.5.0 tick=608 head=54 partial=0 sharedConfig=0 deep=true protected=0 windows=106 skipped=107 promoted=[]
+[AEWindowFix] v0.5.0 tick=808 head=104 partial=0 sharedConfig=0 deep=true protected=0 windows=56 skipped=57 promoted=[]
+[AEWindowFix] v0.5.0 tick=1008 head=154 partial=0 sharedConfig=0 deep=true protected=0 windows=6 skipped=7 promoted=[]
+deep v05 depth=160 missing=false drip=false budget=2048 parallel=8 final=1040 end=1044 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=63 skipped=64 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=63 skipped=64 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=62 skipped=63 promoted=[]
+[AEWindowFix] v0.5.0 tick=600 head=52 partial=0 sharedConfig=0 deep=true protected=0 windows=12 skipped=13 promoted=[]
+deep v05 depth=64 missing=false drip=false budget=2048 parallel=0 final=656 end=660 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+deep v05 depth=2 missing=false drip=false budget=4096 parallel=0 final=408 end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=3 promoted=[]
+deep v05 depth=2 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=1
+deep v05 depth=2 missing=false drip=true budget=1 parallel=12 final=580 end=584 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=5 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=5 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=4 skipped=4 promoted=[]
+deep v05 depth=5 missing=false drip=false budget=4096 parallel=0 final=420 end=424 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=6 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=6 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=4 skipped=4 promoted=1
+deep v05 depth=5 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=5 promoted=1
+deep v05 depth=5 missing=false drip=true budget=1 parallel=12 final=592 end=596 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=24 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=24 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=22 skipped=23 promoted=[]
+deep v05 depth=24 missing=false drip=false budget=4096 parallel=0 final=496 end=500 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=25 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=25 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=22 skipped=23 promoted=1
+deep v05 depth=24 missing=true drip=false budget=1024 parallel=400 final=700 end=704 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=23 skipped=24 promoted=1
+deep v05 depth=24 missing=false drip=true budget=1 parallel=12 final=668 end=672 COMPLETED
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=4 promoted=32
+[AEWindowFix] v0.5.0 tick=72 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=7 skipped=7 promoted=32
+[AEWindowFix] v0.5.0 tick=136 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=9 skipped=9 promoted=16
+fanout v05 reload=false early=80/80 end=440 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=5 skipped=4 promoted=32
+[AEWindowFix] v0.5.0 tick=40 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=7 skipped=6 promoted=32
+[AEWindowFix] v0.5.0 tick=104 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=9 skipped=9 promoted=29
+[AEWindowFix] v0.5.0 tick=408 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=6 skipped=6 promoted=[]
+fanout v05 reload=true early=80/80 end=440 COMPLETED
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+stream updated=true cfg=false conflict=false reload=false drip=false held=1 early=0 end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=false conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=false conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+stream updated=true cfg=false conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=[]
+stream updated=true cfg=false conflict=false reload=true drip=true held=128 early=64 end=420 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=1 early=0 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=128 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=129 early=64 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+stream updated=true cfg=true conflict=true reload=false drip=false held=128 early=0 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+stream updated=true cfg=true conflict=false reload=true drip=true held=128 early=64 end=416 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=1 deep=true protected=0 windows=2 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+stream updated=true cfg=true conflict=false reload=false drip=false held=320 early=160 end=408 COMPLETED
+[AEWindowFix] v0.5.0 tick=4 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=2 promoted=2
+[AEWindowFix] v0.5.0 tick=16 head=1 partial=0 sharedConfig=0 deep=false protected=0 windows=1 skipped=1 promoted=1
+[AEWindowFix] v0.5.0 tick=204 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+priority updated=true {slow=0, long=4, short=8, next=16, wait=400, final=404}
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=3 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=80 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=3 skipped=2 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=2 skipped=2 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=0 windows=1 skipped=1 promoted=[]
+waves updated=true reload=false early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=0 windows=3 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=80 head=1 partial=1 sharedConfig=1 deep=true protected=0 windows=3 skipped=2 promoted=1
+waves updated=true reload=true early=64 {slow=0, parallel=80, wait=400, produce=404, final=412} COMPLETED
+[AEWindowFix] v0.5.0 tick=8 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=208 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=[]
+region v05 config=false reload=false {slow=0, parallel=8, wait=400, a=400, shared=404, b=404, final=408} end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=3 promoted=[]
+region v05 config=false reload=true {slow=0, parallel=0, wait=400, a=400, shared=400, b=404, final=408} end=412 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=2 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=2 promoted=[]
+region v05 config=true reload=false {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+[AEWindowFix] v0.5.0 tick=0 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=1
+[AEWindowFix] v0.5.0 tick=200 head=0 partial=0 sharedConfig=0 deep=true protected=1 windows=2 skipped=3 promoted=[]
+[AEWindowFix] v0.5.0 tick=400 head=1 partial=0 sharedConfig=0 deep=true protected=1 windows=1 skipped=2 promoted=[]
+region v05 config=true reload=true {slow=0, parallel=0, wait=400, a=400, b=404, shared=464, final=468} end=472 COMPLETED
+PASS
